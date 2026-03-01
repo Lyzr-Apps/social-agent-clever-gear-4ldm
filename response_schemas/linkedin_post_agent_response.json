@@ -1,0 +1,32 @@
+{
+  "agent_name": "LinkedIn Post Agent",
+  "agent_id": "69a3e0a20aa02d8262ce204d",
+  "description": "Generates 7 professional LinkedIn posts with thought-leadership tone, paragraph formatting, relevant hashtags, and optimal posting times",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "posts": [
+      {
+        "day": "string",
+        "content": "string",
+        "hashtags": ["string"],
+        "posting_time": "string",
+        "hook": "string"
+      }
+    ],
+    "platform": "string"
+  },
+  "example_response": {
+    "posts": [
+      {
+        "day": "Monday",
+        "content": "The future of AI in business isn't about replacing humans...",
+        "hashtags": ["#AI", "#Leadership", "#Innovation"],
+        "posting_time": "9:00 AM EST",
+        "hook": "The future of AI in business isn't about replacing humans"
+      }
+    ],
+    "platform": "linkedin"
+  }
+}

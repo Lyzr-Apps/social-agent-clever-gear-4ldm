@@ -1,0 +1,53 @@
+{
+  "app_name": "Social Media Content Generator",
+  "pattern": "manager-subagent",
+  "status": "agents_created",
+  "primary_agent_id": "69a3e0cc76e758ceecd3d4cf",
+  "agents": {
+    "content_plan_manager": {
+      "agent_id": "69a3e0cc76e758ceecd3d4cf",
+      "name": "Content Plan Manager",
+      "role": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "managed_agents": [
+        "69a3e0a20aa02d8262ce204d",
+        "69a3e0a3919a2439884b7282",
+        "69a3e0a3f20444e7993a6f3a"
+      ],
+      "response_schema_file": "response_schemas/content_plan_manager_response.json"
+    },
+    "linkedin_post_agent": {
+      "agent_id": "69a3e0a20aa02d8262ce204d",
+      "name": "LinkedIn Post Agent",
+      "role": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "response_schema_file": "response_schemas/linkedin_post_agent_response.json"
+    },
+    "twitter_post_agent": {
+      "agent_id": "69a3e0a3919a2439884b7282",
+      "name": "Twitter Post Agent",
+      "role": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "response_schema_file": "response_schemas/twitter_post_agent_response.json"
+    },
+    "instagram_caption_agent": {
+      "agent_id": "69a3e0a3f20444e7993a6f3a",
+      "name": "Instagram Caption Agent",
+      "role": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "response_schema_file": "response_schemas/instagram_caption_agent_response.json"
+    }
+  }
+}

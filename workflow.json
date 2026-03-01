@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Topic Input", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "Content Plan Manager", "nodeCategory": "agent"},
+    {"id": "linkedin_agent", "type": "Agent", "label": "LinkedIn Post Agent", "nodeCategory": "agent"},
+    {"id": "twitter_agent", "type": "Agent", "label": "Twitter Post Agent", "nodeCategory": "agent"},
+    {"id": "instagram_agent", "type": "Agent", "label": "Instagram Caption Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Weekly Content Plan", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "linkedin_agent"},
+    {"source": "manager_agent", "target": "twitter_agent"},
+    {"source": "manager_agent", "target": "instagram_agent"},
+    {"source": "linkedin_agent", "target": "output_node"},
+    {"source": "twitter_agent", "target": "output_node"},
+    {"source": "instagram_agent", "target": "output_node"}
+  ],
+  "agents": {
+    "manager_agent": {
+      "agent_id": "69a3e0cc76e758ceecd3d4cf",
+      "name": "Content Plan Manager",
+      "description": "Coordinates three platform sub-agents and aggregates outputs into a unified 7-day content calendar",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "managed_agents": [
+        "69a3e0a20aa02d8262ce204d",
+        "69a3e0a3919a2439884b7282",
+        "69a3e0a3f20444e7993a6f3a"
+      ]
+    },
+    "linkedin_agent": {
+      "agent_id": "69a3e0a20aa02d8262ce204d",
+      "name": "LinkedIn Post Agent",
+      "description": "Generates 7 professional LinkedIn posts with thought-leadership tone, paragraph formatting, relevant hashtags, and optimal posting times",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95
+    },
+    "twitter_agent": {
+      "agent_id": "69a3e0a3919a2439884b7282",
+      "name": "Twitter Post Agent",
+      "description": "Generates 7 concise Twitter posts with punchy hooks, trending hashtags, and optimal posting times",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95
+    },
+    "instagram_agent": {
+      "agent_id": "69a3e0a3f20444e7993a6f3a",
+      "name": "Instagram Caption Agent",
+      "description": "Generates 7 Instagram captions with storytelling tone, emoji usage, visual content suggestions, and hashtag blocks",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95
+    }
+  }
+}

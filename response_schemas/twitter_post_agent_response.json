@@ -1,0 +1,34 @@
+{
+  "agent_name": "Twitter Post Agent",
+  "agent_id": "69a3e0a3919a2439884b7282",
+  "description": "Generates 7 concise Twitter posts with punchy hooks, trending hashtags, and optimal posting times",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "posts": [
+      {
+        "day": "string",
+        "content": "string",
+        "hashtags": ["string"],
+        "posting_time": "string",
+        "is_thread_suggested": "boolean",
+        "thread_topic": "string"
+      }
+    ],
+    "platform": "string"
+  },
+  "example_response": {
+    "posts": [
+      {
+        "day": "Monday",
+        "content": "AI won't take your job. But someone using AI will. Here's why adaptability > expertise in 2026. #AI #FutureOfWork",
+        "hashtags": ["#AI", "#FutureOfWork"],
+        "posting_time": "12:00 PM EST",
+        "is_thread_suggested": false,
+        "thread_topic": ""
+      }
+    ],
+    "platform": "twitter"
+  }
+}

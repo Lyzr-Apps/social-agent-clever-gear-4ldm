@@ -1,0 +1,412 @@
+{
+  "agent_name": "Content Plan Manager",
+  "agent_id": "69a3e0cc76e758ceecd3d4cf",
+  "description": "Coordinates three platform sub-agents and aggregates outputs into a unified 7-day content calendar",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "topic": "string",
+    "content_angle": "string",
+    "target_audience": "string",
+    "weekly_plan": {
+      "monday": {
+        "linkedin": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "hook": "string"
+        },
+        "twitter": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "is_thread_suggested": "boolean",
+          "thread_topic": "string"
+        },
+        "instagram": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "visual_suggestion": "string"
+        }
+      },
+      "tuesday": {
+        "linkedin": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "hook": "string"
+        },
+        "twitter": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "is_thread_suggested": "boolean",
+          "thread_topic": "string"
+        },
+        "instagram": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "visual_suggestion": "string"
+        }
+      },
+      "wednesday": {
+        "linkedin": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "hook": "string"
+        },
+        "twitter": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "is_thread_suggested": "boolean",
+          "thread_topic": "string"
+        },
+        "instagram": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "visual_suggestion": "string"
+        }
+      },
+      "thursday": {
+        "linkedin": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "hook": "string"
+        },
+        "twitter": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "is_thread_suggested": "boolean",
+          "thread_topic": "string"
+        },
+        "instagram": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "visual_suggestion": "string"
+        }
+      },
+      "friday": {
+        "linkedin": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "hook": "string"
+        },
+        "twitter": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "is_thread_suggested": "boolean",
+          "thread_topic": "string"
+        },
+        "instagram": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "visual_suggestion": "string"
+        }
+      },
+      "saturday": {
+        "linkedin": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "hook": "string"
+        },
+        "twitter": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "is_thread_suggested": "boolean",
+          "thread_topic": "string"
+        },
+        "instagram": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "visual_suggestion": "string"
+        }
+      },
+      "sunday": {
+        "linkedin": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "hook": "string"
+        },
+        "twitter": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "is_thread_suggested": "boolean",
+          "thread_topic": "string"
+        },
+        "instagram": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "visual_suggestion": "string"
+        }
+      }
+    },
+    "platform_summary": {
+      "linkedin_post_count": "number",
+      "twitter_post_count": "number",
+      "instagram_post_count": "number",
+      "total_posts": "number"
+    }
+  },
+  "example_response": {
+    "topic": "sample string",
+    "content_angle": "sample string",
+    "target_audience": "sample string",
+    "weekly_plan": {
+      "monday": {
+        "linkedin": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "hook": "sample string"
+        },
+        "twitter": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "is_thread_suggested": false,
+          "thread_topic": "sample string"
+        },
+        "instagram": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "visual_suggestion": "sample string"
+        }
+      },
+      "tuesday": {
+        "linkedin": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "hook": "sample string"
+        },
+        "twitter": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "is_thread_suggested": false,
+          "thread_topic": "sample string"
+        },
+        "instagram": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "visual_suggestion": "sample string"
+        }
+      },
+      "wednesday": {
+        "linkedin": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "hook": "sample string"
+        },
+        "twitter": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "is_thread_suggested": false,
+          "thread_topic": "sample string"
+        },
+        "instagram": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "visual_suggestion": "sample string"
+        }
+      },
+      "thursday": {
+        "linkedin": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "hook": "sample string"
+        },
+        "twitter": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "is_thread_suggested": false,
+          "thread_topic": "sample string"
+        },
+        "instagram": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "visual_suggestion": "sample string"
+        }
+      },
+      "friday": {
+        "linkedin": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "hook": "sample string"
+        },
+        "twitter": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "is_thread_suggested": false,
+          "thread_topic": "sample string"
+        },
+        "instagram": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "visual_suggestion": "sample string"
+        }
+      },
+      "saturday": {
+        "linkedin": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "hook": "sample string"
+        },
+        "twitter": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "is_thread_suggested": false,
+          "thread_topic": "sample string"
+        },
+        "instagram": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "visual_suggestion": "sample string"
+        }
+      },
+      "sunday": {
+        "linkedin": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "hook": "sample string"
+        },
+        "twitter": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "is_thread_suggested": false,
+          "thread_topic": "sample string"
+        },
+        "instagram": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "visual_suggestion": "sample string"
+        }
+      }
+    },
+    "platform_summary": {
+      "linkedin_post_count": 0,
+      "twitter_post_count": 0,
+      "instagram_post_count": 0,
+      "total_posts": 0
+    }
+  }
+}

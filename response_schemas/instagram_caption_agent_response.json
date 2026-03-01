@@ -1,0 +1,32 @@
+{
+  "agent_name": "Instagram Caption Agent",
+  "agent_id": "69a3e0a3f20444e7993a6f3a",
+  "description": "Generates 7 Instagram captions with storytelling tone, emoji usage, visual content suggestions, and hashtag blocks",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "posts": [
+      {
+        "day": "string",
+        "content": "string",
+        "hashtags": ["string"],
+        "posting_time": "string",
+        "visual_suggestion": "string"
+      }
+    ],
+    "platform": "string"
+  },
+  "example_response": {
+    "posts": [
+      {
+        "day": "Monday",
+        "content": "Ever wondered what happens when AI meets creativity? Let me tell you a story...",
+        "hashtags": ["#AI", "#Creative", "#Innovation", "#TechLife", "#DigitalTransformation"],
+        "posting_time": "6:00 PM EST",
+        "visual_suggestion": "A split-screen image showing a human brain on one side and a circuit board on the other, merging in the center with colorful light trails"
+      }
+    ],
+    "platform": "instagram"
+  }
+}
