@@ -1,6 +1,6 @@
 {
   "app_name": "Social Media Content Generator",
-  "pattern": "manager-subagent",
+  "pattern": "manager-subagent-with-standalone",
   "status": "agents_created",
   "primary_agent_id": "69a3e0cc76e758ceecd3d4cf",
   "agents": {
@@ -48,6 +48,50 @@
       "temperature": 0.7,
       "top_p": 0.95,
       "response_schema_file": "response_schemas/instagram_caption_agent_response.json"
+    },
+    "visual_content_agent": {
+      "agent_id": "69a53b18fe21f211258d3fbc",
+      "name": "Visual Content Agent",
+      "role": "standalone",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "image_output_config": {"model": "dall-e-3"},
+      "response_schema_file": "response_schemas/visual_content_agent_response.json"
+    },
+    "linkedin_poster_agent": {
+      "agent_id": "69a53b33fe21f211258d3fbe",
+      "name": "LinkedIn Poster Agent",
+      "role": "standalone",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 0.95,
+      "tool_configs": [{"tool_name": "LINKEDIN", "tool_source": "composio", "action_names": ["LINKEDIN_CREATE_LINKED_IN_TEXT_POST"]}],
+      "response_schema_file": "response_schemas/linkedin_poster_agent_response.json"
+    },
+    "twitter_poster_agent": {
+      "agent_id": "69a53b3463b9aae72fb96add",
+      "name": "Twitter Poster Agent",
+      "role": "standalone",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 0.95,
+      "tool_configs": [{"tool_name": "TWITTER", "tool_source": "composio", "action_names": ["TWITTER_CREATION_OF_A_POST"]}],
+      "response_schema_file": "response_schemas/twitter_poster_agent_response.json"
+    },
+    "instagram_poster_agent": {
+      "agent_id": "69a53b34fe21f211258d3fc0",
+      "name": "Instagram Poster Agent",
+      "role": "standalone",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 0.95,
+      "tool_configs": [{"tool_name": "INSTAGRAM", "tool_source": "composio", "action_names": ["INSTAGRAM_CREATE_REEL_OR_FEED_POST"]}],
+      "response_schema_file": "response_schemas/instagram_poster_agent_response.json"
     }
   }
 }

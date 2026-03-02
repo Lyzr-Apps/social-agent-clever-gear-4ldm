@@ -5,6 +5,10 @@
     {"id": "linkedin_agent", "type": "Agent", "label": "LinkedIn Post Agent", "nodeCategory": "agent"},
     {"id": "twitter_agent", "type": "Agent", "label": "Twitter Post Agent", "nodeCategory": "agent"},
     {"id": "instagram_agent", "type": "Agent", "label": "Instagram Caption Agent", "nodeCategory": "agent"},
+    {"id": "visual_agent", "type": "Agent", "label": "Visual Content Agent", "nodeCategory": "agent"},
+    {"id": "linkedin_poster", "type": "Agent", "label": "LinkedIn Poster Agent", "nodeCategory": "agent"},
+    {"id": "twitter_poster", "type": "Agent", "label": "Twitter Poster Agent", "nodeCategory": "agent"},
+    {"id": "instagram_poster", "type": "Agent", "label": "Instagram Poster Agent", "nodeCategory": "agent"},
     {"id": "output_node", "type": "Output", "label": "Weekly Content Plan", "nodeCategory": "end"}
   ],
   "edges": [
@@ -14,7 +18,15 @@
     {"source": "manager_agent", "target": "instagram_agent"},
     {"source": "linkedin_agent", "target": "output_node"},
     {"source": "twitter_agent", "target": "output_node"},
-    {"source": "instagram_agent", "target": "output_node"}
+    {"source": "instagram_agent", "target": "output_node"},
+    {"source": "input_node", "target": "visual_agent"},
+    {"source": "visual_agent", "target": "output_node"},
+    {"source": "input_node", "target": "linkedin_poster"},
+    {"source": "input_node", "target": "twitter_poster"},
+    {"source": "input_node", "target": "instagram_poster"},
+    {"source": "linkedin_poster", "target": "output_node"},
+    {"source": "twitter_poster", "target": "output_node"},
+    {"source": "instagram_poster", "target": "output_node"}
   ],
   "agents": {
     "manager_agent": {
@@ -57,6 +69,46 @@
       "model": "gpt-4.1",
       "temperature": 0.7,
       "top_p": 0.95
+    },
+    "visual_agent": {
+      "agent_id": "69a53b18fe21f211258d3fbc",
+      "name": "Visual Content Agent",
+      "description": "Generates social media visual content including thumbnails, post images, and carousel graphics based on post content and platform requirements",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "image_output_config": {"model": "dall-e-3"}
+    },
+    "linkedin_poster": {
+      "agent_id": "69a53b33fe21f211258d3fbe",
+      "name": "LinkedIn Poster Agent",
+      "description": "Posts content directly to LinkedIn using Composio integration",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 0.95,
+      "tool_configs": [{"tool_name": "LINKEDIN", "tool_source": "composio", "action_names": ["LINKEDIN_CREATE_LINKED_IN_TEXT_POST"]}]
+    },
+    "twitter_poster": {
+      "agent_id": "69a53b3463b9aae72fb96add",
+      "name": "Twitter Poster Agent",
+      "description": "Posts content directly to Twitter/X using Composio integration",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 0.95,
+      "tool_configs": [{"tool_name": "TWITTER", "tool_source": "composio", "action_names": ["TWITTER_CREATION_OF_A_POST"]}]
+    },
+    "instagram_poster": {
+      "agent_id": "69a53b34fe21f211258d3fc0",
+      "name": "Instagram Poster Agent",
+      "description": "Posts content directly to Instagram using Composio integration",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 0.95,
+      "tool_configs": [{"tool_name": "INSTAGRAM", "tool_source": "composio", "action_names": ["INSTAGRAM_CREATE_REEL_OR_FEED_POST"]}]
     }
   }
 }

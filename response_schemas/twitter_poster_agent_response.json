@@ -1,0 +1,32 @@
+{
+  "agent_name": "Twitter Poster Agent",
+  "agent_id": "69a53b3463b9aae72fb96add",
+  "description": "Posts content directly to Twitter/X using Composio integration",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "status": "string",
+      "message": "string",
+      "tweet_url": "string",
+      "platform": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "status": "sample string",
+      "message": "sample string",
+      "tweet_url": "sample string",
+      "platform": "sample string"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

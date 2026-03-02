@@ -1,0 +1,32 @@
+{
+  "agent_name": "Instagram Poster Agent",
+  "agent_id": "69a53b34fe21f211258d3fc0",
+  "description": "Posts content directly to Instagram using Composio integration",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "status": "string",
+      "message": "string",
+      "post_url": "string",
+      "platform": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "status": "sample string",
+      "message": "sample string",
+      "post_url": "sample string",
+      "platform": "sample string"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

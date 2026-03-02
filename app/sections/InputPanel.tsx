@@ -160,6 +160,10 @@ export default function InputPanel({
             <span className="font-bold text-foreground">3.</span>
             Get tailored posts for LinkedIn, Twitter, and Instagram
           </li>
+          <li className="flex gap-2">
+            <span className="font-bold text-foreground">4.</span>
+            Generate visuals and post directly to each platform
+          </li>
         </ol>
       </div>
 
@@ -171,6 +175,10 @@ export default function InputPanel({
             { name: 'LinkedIn Post Agent', role: 'Professional content' },
             { name: 'Twitter Post Agent', role: 'Concise tweets' },
             { name: 'Instagram Caption Agent', role: 'Visual captions' },
+            { name: 'Visual Content Agent', role: 'Image generation' },
+            { name: 'LinkedIn Poster', role: 'Direct posting' },
+            { name: 'Twitter Poster', role: 'Direct posting' },
+            { name: 'Instagram Poster', role: 'Direct posting' },
           ].map((agent) => (
             <div key={agent.name} className="flex items-center justify-between text-xs font-sans">
               <span className="text-foreground">{agent.name}</span>

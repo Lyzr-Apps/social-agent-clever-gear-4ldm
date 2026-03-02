@@ -1,0 +1,32 @@
+{
+  "agent_name": "LinkedIn Poster Agent",
+  "agent_id": "69a53b33fe21f211258d3fbe",
+  "description": "Posts content directly to LinkedIn using Composio integration",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "status": "string",
+      "message": "string",
+      "post_url": "string",
+      "platform": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "status": "sample string",
+      "message": "sample string",
+      "post_url": "sample string",
+      "platform": "sample string"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
